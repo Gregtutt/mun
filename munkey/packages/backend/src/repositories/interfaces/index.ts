@@ -1,0 +1,9 @@
+export type { ConferenceRepository } from './conference-repository';
+export type { CommitteeRepository } from './committee-repository';
+export type { DelegateRepository } from './delegate-repository';
+export type { DebateStateRepository } from './debate-state-repository';
+export type { ResolutionRepository } from './resolution-repository';
+export type { VoteRepository } from './vote-repository';
+export type { MotionRepository } from './motion-repository';
+export type { EventLogRepository } from './event-log-repository';
+export type { ConnectionRepository } from './connection-repository';

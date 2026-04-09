@@ -1,0 +1,98 @@
+{
+  "version": "1.0",
+  "groups": {
+    "infra": {
+      "description": "Infrastructure only - LocalStack, MySQL, OpenSearch, Redis (no application services)",
+      "projects": [],
+      "profiles": [],
+      "infrastructure": true
+    },
+    "v1": {
+      "description": "Strato V1 only - all services (web, ditc, ditc2, jobrunner, schedtask)",
+      "projects": ["strato-core-app"],
+      "profiles": [],
+      "infrastructure": true
+    },
+    "v1-api": {
+      "description": "Strato V1 APIs only - web, ditc, and ditc2",
+      "projects": ["strato-core-app"],
+      "profiles": [],
+      "infrastructure": true
+    },
+    "v1-jobrunner": {
+      "description": "Strato V1 Jobrunner only",
+      "projects": ["strato-core-app"],
+      "profiles": [],
+      "infrastructure": true
+    },
+    "v1-schedtask": {
+      "description": "Strato V1 Schedtask only",
+      "projects": ["strato-core-app"],
+      "profiles": [],
+      "infrastructure": true
+    },
+    "v2-api": {
+      "description": "Strato 2.0 API services only (web, ditc, authfw-api, design-system, dsconnector, odata)",
+      "projects": ["strato-core-app", "strato-ui-design-system", "strato-core-auth-framework"],
+      "profiles": [],
+      "infrastructure": true,
+      "dependencies": ["strato-core-serverless", "strato-datasource-connector"]
+    },
+    "v2-event-handler": {
+      "description": "Strato 2.0 Event Handler services only (authfw-event-handlers, event-handler, mdb-trigger, mdb-watcher, opensearch)",
+      "projects": ["strato-core-auth-framework"],
+      "profiles": [],
+      "infrastructure": true,
+      "dependencies": ["strato-core-serverless", "strato-integ-mongodb-trigger"]
+    },
+    "v2-auth": {
+      "description": "Strato 2.0 Auth Framework (all API + Event Handler services)",
+      "projects": ["strato-core-app", "strato-ui-design-system", "strato-core-auth-framework"],
+      "profiles": ["api", "event-handler"],
+      "infrastructure": true,
+      "dependencies": ["strato-core-serverless", "strato-datasource-connector"]
+    },
+    "v2-full": {
+      "description": "Full Strato 2.0 stack",
+      "projects": [
+        "strato-core-app",
+        "strato-ui-design-system",
+        "strato-core-auth-framework",
+        "strato-event-reactor",
+        "strato-core-people",
+        "strato-storage-store-deck"
+      ],
+      "profiles": ["api", "event-handler", "event-reactor"],
+      "infrastructure": true,
+      "dependencies": [
+        "strato-core-serverless",
+        "strato-datasource-connector",
+        "strato-integ-mongodb-trigger"
+      ]
+    },
+    "reporting-api": {
+      "description": "OData Reporting API (infra + V2 API services + odata-reporting-api)",
+      "projects": ["strato-analytics-external-odata", "strato-core-app", "strato-core-auth-framework"],
+      "profiles": [],
+      "infrastructure": true,
+      "dependencies": ["strato-spn-platform-serverless"]
+    },
+    "reporting-event": {
+      "description": "OData Reporting S3 Events (infra + odata-reporting-s3events)",
+      "projects": ["strato-analytics-external-odata"],
+      "profiles": [],
+      "infrastructure": true,
+      "dependencies": ["strato-spn-platform-serverless"]
+    },
+    "reporting-full": {
+      "description": "Full OData Reporting stack (API + S3 Events)",
+      "projects": ["strato-analytics-external-odata", "strato-core-app", "strato-core-auth-framework"],
+      "profiles": [],
+      "infrastructure": true,
+      "dependencies": ["strato-spn-platform-serverless"]
+    }
+  },
+  "defaults": {
+    "group": "v2-auth"
+  }
+}

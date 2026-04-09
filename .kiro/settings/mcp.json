@@ -1,0 +1,118 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ],
+      "autoApprove": [
+        "browser_navigate",
+        "browser_type",
+        "browser_click",
+        "browser_snapshot",
+        "browser_wait_for",
+        "browser_take_screenshot",
+        "browser_close",
+        "browser_run_code",
+        "browser_fill_form",
+        "browser_console_messages",
+        "browser_network_requests",
+        "browser_evaluate"
+      ],
+      "disabled": false
+    },
+    "awslabs.aws-api-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-api-mcp-server@latest"
+      ],
+      "env": {
+        "AWS_REGION": "us-west-2",
+        "AWS_API_MCP_PROFILE_NAME": "Strato-Core-Development",
+        "READ_OPERATIONS_ONLY": "true",
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "*",
+        "call_aws"
+      ]
+    },
+    "awslabs.cloudwatch-mcp-server": {
+      "autoApprove": [
+        "describe_log_groups",
+        "execute_log_insights_query",
+        "get_metric_data",
+        "get_logs_insight_query_results",
+        "analyze_log_group"
+      ],
+      "disabled": true,
+      "command": "uvx",
+      "args": [
+        "awslabs.cloudwatch-mcp-server@latest"
+      ],
+      "env": {
+        "AWS_REGION": "us-west-2",
+        "AWS_PROFILE": "Strato-Core-Development",
+        "FASTMCP_LOG_LEVEL": "INFO"
+      },
+      "transportType": "stdio"
+    },
+    "strato-translate": {
+      "command": "npx",
+      "args": [
+        "tsx",
+        "tools/strato-translate/src/mcp/server.ts"
+      ],
+      "disabled": false,
+      "autoApprove": [
+        "diff",
+        "diff-with-context",
+        "status",
+        "check",
+        "config",
+        "glossary-list",
+        "glossary-suggest",
+        "glossary-extract-candidates"
+      ]
+    },
+    "serena": {
+      "command": "uvx",
+      "disabled": false,
+      "args": [
+        "--from",
+        "git+https://github.com/oraios/serena",
+        "serena",
+        "start-mcp-server",
+        "--context",
+        "ide",
+        "--project",
+        "${workspaceFolder}",
+        "--enable-web-dashboard",
+        "False"
+      ],
+      "autoApprove": [
+        "find_symbol",
+        "search_for_pattern",
+        "find_file",
+        "think_about_collected_information",
+        "think_about_task_adherence",
+        "think_about_whether_you_are_done",
+        "get_symbols_overview",
+        "find_referencing_symbols",
+        "activate_project",
+        "list_dir",
+        "check_onboarding_performed",
+        "get_current_config",
+        "read_memory"
+      ],
+      "disabledTools": [
+        "replace_content",
+        "replace_symbol_body",
+        "insert_after_symbol",
+        "insert_before_symbol",
+        "rename_symbol"
+      ]
+    }
+  }
+}

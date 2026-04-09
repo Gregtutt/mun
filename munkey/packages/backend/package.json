@@ -1,0 +1,39 @@
+{
+    "name": "@munkey/backend",
+    "version": "1.0.0",
+    "private": true,
+    "main": "src/index.ts",
+    "scripts": {
+        "build": "tsc --noEmit",
+        "lint": "tsc --noEmit",
+        "dev": "DYNAMODB_ENDPOINT=http://localhost:8000 DYNAMODB_TABLE_NAME=MunkeyTable WEBSOCKET_TABLE_NAME=WebSocketConnections ALLOWED_ORIGINS=* node --import tsx src/local-server.ts"
+    },
+    "dependencies": {
+        "@aws-sdk/client-apigatewaymanagementapi": "^3.500.0",
+        "@aws-sdk/client-bedrock-agent-runtime": "^3.500.0",
+        "@aws-sdk/client-cognito-identity-provider": "^3.500.0",
+        "@aws-sdk/client-dynamodb": "^3.500.0",
+        "@aws-sdk/client-s3": "^3.500.0",
+        "@aws-sdk/lib-dynamodb": "^3.500.0",
+        "@aws-sdk/s3-request-presigner": "^3.1003.0",
+        "@middy/core": "^5.3.0",
+        "@middy/http-header-normalizer": "^5.3.0",
+        "@middy/http-json-body-parser": "^5.3.0",
+        "@middy/http-response-serializer": "^5.3.0",
+        "@munkey/shared": "*",
+        "jsonwebtoken": "^9.0.0",
+        "jwks-rsa": "^3.1.0",
+        "uuid": "^9.0.0",
+        "zod": "^3.22.0"
+    },
+    "devDependencies": {
+        "@types/aws-lambda": "^8.10.130",
+        "@types/express": "^5.0.6",
+        "@types/jsonwebtoken": "^9.0.0",
+        "@types/uuid": "^9.0.0",
+        "cors": "^2.8.6",
+        "express": "^5.2.1",
+        "tsx": "^4.21.0",
+        "typescript": "^5.4.0"
+    }
+}

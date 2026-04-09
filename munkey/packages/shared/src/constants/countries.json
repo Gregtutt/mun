@@ -1,0 +1,1988 @@
+[
+    {
+        "name": "Afghanistan",
+        "shortName": "Afghanistan",
+        "aliases": [
+            "AFG"
+        ],
+        "isoCode": "AF",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Albania",
+        "shortName": "Albania",
+        "aliases": [
+            "ALB"
+        ],
+        "isoCode": "AL",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Algeria",
+        "shortName": "Algeria",
+        "aliases": [
+            "DZA"
+        ],
+        "isoCode": "DZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Andorra",
+        "shortName": "Andorra",
+        "aliases": [
+            "AND"
+        ],
+        "isoCode": "AD",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Angola",
+        "shortName": "Angola",
+        "aliases": [
+            "AGO"
+        ],
+        "isoCode": "AO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Antigua and Barbuda",
+        "shortName": "Antigua and Barbuda",
+        "aliases": [
+            "ATG"
+        ],
+        "isoCode": "AG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Argentina",
+        "shortName": "Argentina",
+        "aliases": [
+            "ARG"
+        ],
+        "isoCode": "AR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Armenia",
+        "shortName": "Armenia",
+        "aliases": [
+            "ARM"
+        ],
+        "isoCode": "AM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Australia",
+        "shortName": "Australia",
+        "aliases": [
+            "AUS"
+        ],
+        "isoCode": "AU",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Austria",
+        "shortName": "Austria",
+        "aliases": [
+            "AUT"
+        ],
+        "isoCode": "AT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Azerbaijan",
+        "shortName": "Azerbaijan",
+        "aliases": [
+            "AZE"
+        ],
+        "isoCode": "AZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Bahamas",
+        "shortName": "Bahamas",
+        "aliases": [
+            "BHS",
+            "The Bahamas"
+        ],
+        "isoCode": "BS",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Bahrain",
+        "shortName": "Bahrain",
+        "aliases": [
+            "BHR"
+        ],
+        "isoCode": "BH",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Bangladesh",
+        "shortName": "Bangladesh",
+        "aliases": [
+            "BGD"
+        ],
+        "isoCode": "BD",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Barbados",
+        "shortName": "Barbados",
+        "aliases": [
+            "BRB"
+        ],
+        "isoCode": "BB",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Belarus",
+        "shortName": "Belarus",
+        "aliases": [
+            "BLR"
+        ],
+        "isoCode": "BY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Belgium",
+        "shortName": "Belgium",
+        "aliases": [
+            "BEL"
+        ],
+        "isoCode": "BE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Belize",
+        "shortName": "Belize",
+        "aliases": [
+            "BLZ"
+        ],
+        "isoCode": "BZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Benin",
+        "shortName": "Benin",
+        "aliases": [
+            "BEN"
+        ],
+        "isoCode": "BJ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Bhutan",
+        "shortName": "Bhutan",
+        "aliases": [
+            "BTN"
+        ],
+        "isoCode": "BT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Bolivia (Plurinational State of)",
+        "shortName": "Bolivia",
+        "aliases": [
+            "BOL"
+        ],
+        "isoCode": "BO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Bosnia and Herzegovina",
+        "shortName": "Bosnia",
+        "aliases": [
+            "BIH"
+        ],
+        "isoCode": "BA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Botswana",
+        "shortName": "Botswana",
+        "aliases": [
+            "BWA"
+        ],
+        "isoCode": "BW",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Brazil",
+        "shortName": "Brazil",
+        "aliases": [
+            "BRA"
+        ],
+        "isoCode": "BR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Brunei Darussalam",
+        "shortName": "Brunei",
+        "aliases": [
+            "BRN"
+        ],
+        "isoCode": "BN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Bulgaria",
+        "shortName": "Bulgaria",
+        "aliases": [
+            "BGR"
+        ],
+        "isoCode": "BG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Burkina Faso",
+        "shortName": "Burkina Faso",
+        "aliases": [
+            "BFA"
+        ],
+        "isoCode": "BF",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Burundi",
+        "shortName": "Burundi",
+        "aliases": [
+            "BDI"
+        ],
+        "isoCode": "BI",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Cabo Verde",
+        "shortName": "Cape Verde",
+        "aliases": [
+            "CPV",
+            "Cape Verde"
+        ],
+        "isoCode": "CV",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Cambodia",
+        "shortName": "Cambodia",
+        "aliases": [
+            "KHM"
+        ],
+        "isoCode": "KH",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Cameroon",
+        "shortName": "Cameroon",
+        "aliases": [
+            "CMR"
+        ],
+        "isoCode": "CM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Canada",
+        "shortName": "Canada",
+        "aliases": [
+            "CAN"
+        ],
+        "isoCode": "CA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Central African Republic",
+        "shortName": "Central African Republic",
+        "aliases": [
+            "CAF",
+            "CAR"
+        ],
+        "isoCode": "CF",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Chad",
+        "shortName": "Chad",
+        "aliases": [
+            "TCD"
+        ],
+        "isoCode": "TD",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Chile",
+        "shortName": "Chile",
+        "aliases": [
+            "CHL"
+        ],
+        "isoCode": "CL",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "China",
+        "shortName": "China",
+        "aliases": [
+            "CHN",
+            "PRC"
+        ],
+        "isoCode": "CN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Colombia",
+        "shortName": "Colombia",
+        "aliases": [
+            "COL"
+        ],
+        "isoCode": "CO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Comoros",
+        "shortName": "Comoros",
+        "aliases": [
+            "COM"
+        ],
+        "isoCode": "KM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Congo",
+        "shortName": "Congo",
+        "aliases": [
+            "COG",
+            "Republic of the Congo"
+        ],
+        "isoCode": "CG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Costa Rica",
+        "shortName": "Costa Rica",
+        "aliases": [
+            "CRI"
+        ],
+        "isoCode": "CR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Côte d'Ivoire",
+        "shortName": "Ivory Coast",
+        "aliases": [
+            "CIV",
+            "Ivory Coast"
+        ],
+        "isoCode": "CI",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Croatia",
+        "shortName": "Croatia",
+        "aliases": [
+            "HRV"
+        ],
+        "isoCode": "HR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Cuba",
+        "shortName": "Cuba",
+        "aliases": [
+            "CUB"
+        ],
+        "isoCode": "CU",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Cyprus",
+        "shortName": "Cyprus",
+        "aliases": [
+            "CYP"
+        ],
+        "isoCode": "CY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Czechia",
+        "shortName": "Czech Republic",
+        "aliases": [
+            "CZE",
+            "Czech Republic"
+        ],
+        "isoCode": "CZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Democratic People's Republic of Korea",
+        "shortName": "North Korea",
+        "aliases": [
+            "PRK",
+            "DPRK",
+            "North Korea"
+        ],
+        "isoCode": "KP",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Democratic Republic of the Congo",
+        "shortName": "DR Congo",
+        "aliases": [
+            "COD",
+            "DRC"
+        ],
+        "isoCode": "CD",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Denmark",
+        "shortName": "Denmark",
+        "aliases": [
+            "DNK"
+        ],
+        "isoCode": "DK",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Djibouti",
+        "shortName": "Djibouti",
+        "aliases": [
+            "DJI"
+        ],
+        "isoCode": "DJ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Dominica",
+        "shortName": "Dominica",
+        "aliases": [
+            "DMA"
+        ],
+        "isoCode": "DM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Dominican Republic",
+        "shortName": "Dominican Republic",
+        "aliases": [
+            "DOM"
+        ],
+        "isoCode": "DO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Ecuador",
+        "shortName": "Ecuador",
+        "aliases": [
+            "ECU"
+        ],
+        "isoCode": "EC",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Egypt",
+        "shortName": "Egypt",
+        "aliases": [
+            "EGY"
+        ],
+        "isoCode": "EG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "El Salvador",
+        "shortName": "El Salvador",
+        "aliases": [
+            "SLV"
+        ],
+        "isoCode": "SV",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Equatorial Guinea",
+        "shortName": "Equatorial Guinea",
+        "aliases": [
+            "GNQ"
+        ],
+        "isoCode": "GQ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Eritrea",
+        "shortName": "Eritrea",
+        "aliases": [
+            "ERI"
+        ],
+        "isoCode": "ER",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Estonia",
+        "shortName": "Estonia",
+        "aliases": [
+            "EST"
+        ],
+        "isoCode": "EE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Eswatini",
+        "shortName": "Eswatini",
+        "aliases": [
+            "SWZ",
+            "Swaziland"
+        ],
+        "isoCode": "SZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Ethiopia",
+        "shortName": "Ethiopia",
+        "aliases": [
+            "ETH"
+        ],
+        "isoCode": "ET",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Fiji",
+        "shortName": "Fiji",
+        "aliases": [
+            "FJI"
+        ],
+        "isoCode": "FJ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Finland",
+        "shortName": "Finland",
+        "aliases": [
+            "FIN"
+        ],
+        "isoCode": "FI",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "France",
+        "shortName": "France",
+        "aliases": [
+            "FRA"
+        ],
+        "isoCode": "FR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Gabon",
+        "shortName": "Gabon",
+        "aliases": [
+            "GAB"
+        ],
+        "isoCode": "GA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Gambia",
+        "shortName": "Gambia",
+        "aliases": [
+            "GMB",
+            "The Gambia"
+        ],
+        "isoCode": "GM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Georgia",
+        "shortName": "Georgia",
+        "aliases": [
+            "GEO"
+        ],
+        "isoCode": "GE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Germany",
+        "shortName": "Germany",
+        "aliases": [
+            "DEU"
+        ],
+        "isoCode": "DE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Ghana",
+        "shortName": "Ghana",
+        "aliases": [
+            "GHA"
+        ],
+        "isoCode": "GH",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Greece",
+        "shortName": "Greece",
+        "aliases": [
+            "GRC"
+        ],
+        "isoCode": "GR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Grenada",
+        "shortName": "Grenada",
+        "aliases": [
+            "GRD"
+        ],
+        "isoCode": "GD",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Guatemala",
+        "shortName": "Guatemala",
+        "aliases": [
+            "GTM"
+        ],
+        "isoCode": "GT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Guinea",
+        "shortName": "Guinea",
+        "aliases": [
+            "GIN"
+        ],
+        "isoCode": "GN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Guinea-Bissau",
+        "shortName": "Guinea-Bissau",
+        "aliases": [
+            "GNB"
+        ],
+        "isoCode": "GW",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Guyana",
+        "shortName": "Guyana",
+        "aliases": [
+            "GUY"
+        ],
+        "isoCode": "GY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Haiti",
+        "shortName": "Haiti",
+        "aliases": [
+            "HTI"
+        ],
+        "isoCode": "HT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Honduras",
+        "shortName": "Honduras",
+        "aliases": [
+            "HND"
+        ],
+        "isoCode": "HN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Hungary",
+        "shortName": "Hungary",
+        "aliases": [
+            "HUN"
+        ],
+        "isoCode": "HU",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Iceland",
+        "shortName": "Iceland",
+        "aliases": [
+            "ISL"
+        ],
+        "isoCode": "IS",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "India",
+        "shortName": "India",
+        "aliases": [
+            "IND"
+        ],
+        "isoCode": "IN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Indonesia",
+        "shortName": "Indonesia",
+        "aliases": [
+            "IDN"
+        ],
+        "isoCode": "ID",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Iran (Islamic Republic of)",
+        "shortName": "Iran",
+        "aliases": [
+            "IRN",
+            "Iran"
+        ],
+        "isoCode": "IR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Iraq",
+        "shortName": "Iraq",
+        "aliases": [
+            "IRQ"
+        ],
+        "isoCode": "IQ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Ireland",
+        "shortName": "Ireland",
+        "aliases": [
+            "IRL"
+        ],
+        "isoCode": "IE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Israel",
+        "shortName": "Israel",
+        "aliases": [
+            "ISR"
+        ],
+        "isoCode": "IL",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Italy",
+        "shortName": "Italy",
+        "aliases": [
+            "ITA"
+        ],
+        "isoCode": "IT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Jamaica",
+        "shortName": "Jamaica",
+        "aliases": [
+            "JAM"
+        ],
+        "isoCode": "JM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Japan",
+        "shortName": "Japan",
+        "aliases": [
+            "JPN"
+        ],
+        "isoCode": "JP",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Jordan",
+        "shortName": "Jordan",
+        "aliases": [
+            "JOR"
+        ],
+        "isoCode": "JO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Kazakhstan",
+        "shortName": "Kazakhstan",
+        "aliases": [
+            "KAZ"
+        ],
+        "isoCode": "KZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Kenya",
+        "shortName": "Kenya",
+        "aliases": [
+            "KEN"
+        ],
+        "isoCode": "KE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Kiribati",
+        "shortName": "Kiribati",
+        "aliases": [
+            "KIR"
+        ],
+        "isoCode": "KI",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Kuwait",
+        "shortName": "Kuwait",
+        "aliases": [
+            "KWT"
+        ],
+        "isoCode": "KW",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Kyrgyzstan",
+        "shortName": "Kyrgyzstan",
+        "aliases": [
+            "KGZ"
+        ],
+        "isoCode": "KG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Lao People's Democratic Republic",
+        "shortName": "Laos",
+        "aliases": [
+            "LAO",
+            "Laos"
+        ],
+        "isoCode": "LA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Latvia",
+        "shortName": "Latvia",
+        "aliases": [
+            "LVA"
+        ],
+        "isoCode": "LV",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Lebanon",
+        "shortName": "Lebanon",
+        "aliases": [
+            "LBN"
+        ],
+        "isoCode": "LB",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Lesotho",
+        "shortName": "Lesotho",
+        "aliases": [
+            "LSO"
+        ],
+        "isoCode": "LS",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Liberia",
+        "shortName": "Liberia",
+        "aliases": [
+            "LBR"
+        ],
+        "isoCode": "LR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Libya",
+        "shortName": "Libya",
+        "aliases": [
+            "LBY"
+        ],
+        "isoCode": "LY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Liechtenstein",
+        "shortName": "Liechtenstein",
+        "aliases": [
+            "LIE"
+        ],
+        "isoCode": "LI",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Lithuania",
+        "shortName": "Lithuania",
+        "aliases": [
+            "LTU"
+        ],
+        "isoCode": "LT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Luxembourg",
+        "shortName": "Luxembourg",
+        "aliases": [
+            "LUX"
+        ],
+        "isoCode": "LU",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Madagascar",
+        "shortName": "Madagascar",
+        "aliases": [
+            "MDG"
+        ],
+        "isoCode": "MG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Malawi",
+        "shortName": "Malawi",
+        "aliases": [
+            "MWI"
+        ],
+        "isoCode": "MW",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Malaysia",
+        "shortName": "Malaysia",
+        "aliases": [
+            "MYS"
+        ],
+        "isoCode": "MY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Maldives",
+        "shortName": "Maldives",
+        "aliases": [
+            "MDV"
+        ],
+        "isoCode": "MV",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Mali",
+        "shortName": "Mali",
+        "aliases": [
+            "MLI"
+        ],
+        "isoCode": "ML",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Malta",
+        "shortName": "Malta",
+        "aliases": [
+            "MLT"
+        ],
+        "isoCode": "MT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Marshall Islands",
+        "shortName": "Marshall Islands",
+        "aliases": [
+            "MHL"
+        ],
+        "isoCode": "MH",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Mauritania",
+        "shortName": "Mauritania",
+        "aliases": [
+            "MRT"
+        ],
+        "isoCode": "MR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Mauritius",
+        "shortName": "Mauritius",
+        "aliases": [
+            "MUS"
+        ],
+        "isoCode": "MU",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Mexico",
+        "shortName": "Mexico",
+        "aliases": [
+            "MEX"
+        ],
+        "isoCode": "MX",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Micronesia (Federated States of)",
+        "shortName": "Micronesia",
+        "aliases": [
+            "FSM"
+        ],
+        "isoCode": "FM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Monaco",
+        "shortName": "Monaco",
+        "aliases": [
+            "MCO"
+        ],
+        "isoCode": "MC",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Mongolia",
+        "shortName": "Mongolia",
+        "aliases": [
+            "MNG"
+        ],
+        "isoCode": "MN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Montenegro",
+        "shortName": "Montenegro",
+        "aliases": [
+            "MNE"
+        ],
+        "isoCode": "ME",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Morocco",
+        "shortName": "Morocco",
+        "aliases": [
+            "MAR"
+        ],
+        "isoCode": "MA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Mozambique",
+        "shortName": "Mozambique",
+        "aliases": [
+            "MOZ"
+        ],
+        "isoCode": "MZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Myanmar",
+        "shortName": "Myanmar",
+        "aliases": [
+            "MMR",
+            "Burma"
+        ],
+        "isoCode": "MM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Namibia",
+        "shortName": "Namibia",
+        "aliases": [
+            "NAM"
+        ],
+        "isoCode": "NA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Nauru",
+        "shortName": "Nauru",
+        "aliases": [
+            "NRU"
+        ],
+        "isoCode": "NR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Nepal",
+        "shortName": "Nepal",
+        "aliases": [
+            "NPL"
+        ],
+        "isoCode": "NP",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Netherlands",
+        "shortName": "Netherlands",
+        "aliases": [
+            "NLD",
+            "Holland"
+        ],
+        "isoCode": "NL",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "New Zealand",
+        "shortName": "New Zealand",
+        "aliases": [
+            "NZL"
+        ],
+        "isoCode": "NZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Nicaragua",
+        "shortName": "Nicaragua",
+        "aliases": [
+            "NIC"
+        ],
+        "isoCode": "NI",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Niger",
+        "shortName": "Niger",
+        "aliases": [
+            "NER"
+        ],
+        "isoCode": "NE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Nigeria",
+        "shortName": "Nigeria",
+        "aliases": [
+            "NGA"
+        ],
+        "isoCode": "NG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "North Macedonia",
+        "shortName": "North Macedonia",
+        "aliases": [
+            "MKD",
+            "Macedonia"
+        ],
+        "isoCode": "MK",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Norway",
+        "shortName": "Norway",
+        "aliases": [
+            "NOR"
+        ],
+        "isoCode": "NO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Oman",
+        "shortName": "Oman",
+        "aliases": [
+            "OMN"
+        ],
+        "isoCode": "OM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Pakistan",
+        "shortName": "Pakistan",
+        "aliases": [
+            "PAK"
+        ],
+        "isoCode": "PK",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Palau",
+        "shortName": "Palau",
+        "aliases": [
+            "PLW"
+        ],
+        "isoCode": "PW",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Panama",
+        "shortName": "Panama",
+        "aliases": [
+            "PAN"
+        ],
+        "isoCode": "PA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Papua New Guinea",
+        "shortName": "Papua New Guinea",
+        "aliases": [
+            "PNG"
+        ],
+        "isoCode": "PG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Paraguay",
+        "shortName": "Paraguay",
+        "aliases": [
+            "PRY"
+        ],
+        "isoCode": "PY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Peru",
+        "shortName": "Peru",
+        "aliases": [
+            "PER"
+        ],
+        "isoCode": "PE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Philippines",
+        "shortName": "Philippines",
+        "aliases": [
+            "PHL"
+        ],
+        "isoCode": "PH",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Poland",
+        "shortName": "Poland",
+        "aliases": [
+            "POL"
+        ],
+        "isoCode": "PL",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Portugal",
+        "shortName": "Portugal",
+        "aliases": [
+            "PRT"
+        ],
+        "isoCode": "PT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Qatar",
+        "shortName": "Qatar",
+        "aliases": [
+            "QAT"
+        ],
+        "isoCode": "QA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Republic of Korea",
+        "shortName": "South Korea",
+        "aliases": [
+            "KOR",
+            "South Korea"
+        ],
+        "isoCode": "KR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Republic of Moldova",
+        "shortName": "Moldova",
+        "aliases": [
+            "MDA",
+            "Moldova"
+        ],
+        "isoCode": "MD",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Romania",
+        "shortName": "Romania",
+        "aliases": [
+            "ROU"
+        ],
+        "isoCode": "RO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Russian Federation",
+        "shortName": "Russia",
+        "aliases": [
+            "RUS",
+            "Russia"
+        ],
+        "isoCode": "RU",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Rwanda",
+        "shortName": "Rwanda",
+        "aliases": [
+            "RWA"
+        ],
+        "isoCode": "RW",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Saint Kitts and Nevis",
+        "shortName": "Saint Kitts and Nevis",
+        "aliases": [
+            "KNA"
+        ],
+        "isoCode": "KN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Saint Lucia",
+        "shortName": "Saint Lucia",
+        "aliases": [
+            "LCA"
+        ],
+        "isoCode": "LC",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Saint Vincent and the Grenadines",
+        "shortName": "Saint Vincent",
+        "aliases": [
+            "VCT"
+        ],
+        "isoCode": "VC",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Samoa",
+        "shortName": "Samoa",
+        "aliases": [
+            "WSM"
+        ],
+        "isoCode": "WS",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "San Marino",
+        "shortName": "San Marino",
+        "aliases": [
+            "SMR"
+        ],
+        "isoCode": "SM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Sao Tome and Principe",
+        "shortName": "Sao Tome and Principe",
+        "aliases": [
+            "STP"
+        ],
+        "isoCode": "ST",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Saudi Arabia",
+        "shortName": "Saudi Arabia",
+        "aliases": [
+            "SAU",
+            "KSA"
+        ],
+        "isoCode": "SA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Senegal",
+        "shortName": "Senegal",
+        "aliases": [
+            "SEN"
+        ],
+        "isoCode": "SN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Serbia",
+        "shortName": "Serbia",
+        "aliases": [
+            "SRB"
+        ],
+        "isoCode": "RS",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Seychelles",
+        "shortName": "Seychelles",
+        "aliases": [
+            "SYC"
+        ],
+        "isoCode": "SC",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Sierra Leone",
+        "shortName": "Sierra Leone",
+        "aliases": [
+            "SLE"
+        ],
+        "isoCode": "SL",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Singapore",
+        "shortName": "Singapore",
+        "aliases": [
+            "SGP"
+        ],
+        "isoCode": "SG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Slovakia",
+        "shortName": "Slovakia",
+        "aliases": [
+            "SVK"
+        ],
+        "isoCode": "SK",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Slovenia",
+        "shortName": "Slovenia",
+        "aliases": [
+            "SVN"
+        ],
+        "isoCode": "SI",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Solomon Islands",
+        "shortName": "Solomon Islands",
+        "aliases": [
+            "SLB"
+        ],
+        "isoCode": "SB",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Somalia",
+        "shortName": "Somalia",
+        "aliases": [
+            "SOM"
+        ],
+        "isoCode": "SO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "South Africa",
+        "shortName": "South Africa",
+        "aliases": [
+            "ZAF",
+            "RSA"
+        ],
+        "isoCode": "ZA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "South Sudan",
+        "shortName": "South Sudan",
+        "aliases": [
+            "SSD"
+        ],
+        "isoCode": "SS",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Spain",
+        "shortName": "Spain",
+        "aliases": [
+            "ESP"
+        ],
+        "isoCode": "ES",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Sri Lanka",
+        "shortName": "Sri Lanka",
+        "aliases": [
+            "LKA"
+        ],
+        "isoCode": "LK",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Sudan",
+        "shortName": "Sudan",
+        "aliases": [
+            "SDN"
+        ],
+        "isoCode": "SD",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Suriname",
+        "shortName": "Suriname",
+        "aliases": [
+            "SUR"
+        ],
+        "isoCode": "SR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Sweden",
+        "shortName": "Sweden",
+        "aliases": [
+            "SWE"
+        ],
+        "isoCode": "SE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Switzerland",
+        "shortName": "Switzerland",
+        "aliases": [
+            "CHE"
+        ],
+        "isoCode": "CH",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Syrian Arab Republic",
+        "shortName": "Syria",
+        "aliases": [
+            "SYR",
+            "Syria"
+        ],
+        "isoCode": "SY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Tajikistan",
+        "shortName": "Tajikistan",
+        "aliases": [
+            "TJK"
+        ],
+        "isoCode": "TJ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Thailand",
+        "shortName": "Thailand",
+        "aliases": [
+            "THA"
+        ],
+        "isoCode": "TH",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Timor-Leste",
+        "shortName": "East Timor",
+        "aliases": [
+            "TLS",
+            "East Timor"
+        ],
+        "isoCode": "TL",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Togo",
+        "shortName": "Togo",
+        "aliases": [
+            "TGO"
+        ],
+        "isoCode": "TG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Tonga",
+        "shortName": "Tonga",
+        "aliases": [
+            "TON"
+        ],
+        "isoCode": "TO",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Trinidad and Tobago",
+        "shortName": "Trinidad and Tobago",
+        "aliases": [
+            "TTO"
+        ],
+        "isoCode": "TT",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Tunisia",
+        "shortName": "Tunisia",
+        "aliases": [
+            "TUN"
+        ],
+        "isoCode": "TN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Türkiye",
+        "shortName": "Turkey",
+        "aliases": [
+            "TUR",
+            "Turkey"
+        ],
+        "isoCode": "TR",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Turkmenistan",
+        "shortName": "Turkmenistan",
+        "aliases": [
+            "TKM"
+        ],
+        "isoCode": "TM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Tuvalu",
+        "shortName": "Tuvalu",
+        "aliases": [
+            "TUV"
+        ],
+        "isoCode": "TV",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Uganda",
+        "shortName": "Uganda",
+        "aliases": [
+            "UGA"
+        ],
+        "isoCode": "UG",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Ukraine",
+        "shortName": "Ukraine",
+        "aliases": [
+            "UKR"
+        ],
+        "isoCode": "UA",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "United Arab Emirates",
+        "shortName": "UAE",
+        "aliases": [
+            "ARE",
+            "UAE"
+        ],
+        "isoCode": "AE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "United Kingdom of Great Britain and Northern Ireland",
+        "shortName": "United Kingdom",
+        "aliases": [
+            "GBR",
+            "UK",
+            "Britain"
+        ],
+        "isoCode": "GB",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "United Republic of Tanzania",
+        "shortName": "Tanzania",
+        "aliases": [
+            "TZA",
+            "Tanzania"
+        ],
+        "isoCode": "TZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "United States of America",
+        "shortName": "United States",
+        "aliases": [
+            "USA",
+            "US",
+            "America"
+        ],
+        "isoCode": "US",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Uruguay",
+        "shortName": "Uruguay",
+        "aliases": [
+            "URY"
+        ],
+        "isoCode": "UY",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Uzbekistan",
+        "shortName": "Uzbekistan",
+        "aliases": [
+            "UZB"
+        ],
+        "isoCode": "UZ",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Vanuatu",
+        "shortName": "Vanuatu",
+        "aliases": [
+            "VUT"
+        ],
+        "isoCode": "VU",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Venezuela (Bolivarian Republic of)",
+        "shortName": "Venezuela",
+        "aliases": [
+            "VEN",
+            "Venezuela"
+        ],
+        "isoCode": "VE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Viet Nam",
+        "shortName": "Vietnam",
+        "aliases": [
+            "VNM",
+            "Vietnam"
+        ],
+        "isoCode": "VN",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Yemen",
+        "shortName": "Yemen",
+        "aliases": [
+            "YEM"
+        ],
+        "isoCode": "YE",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Zambia",
+        "shortName": "Zambia",
+        "aliases": [
+            "ZMB"
+        ],
+        "isoCode": "ZM",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Zimbabwe",
+        "shortName": "Zimbabwe",
+        "aliases": [
+            "ZWE"
+        ],
+        "isoCode": "ZW",
+        "unMember": true,
+        "observer": false
+    },
+    {
+        "name": "Holy See",
+        "shortName": "Vatican",
+        "aliases": [
+            "VAT",
+            "Vatican",
+            "Vatican City"
+        ],
+        "isoCode": "VA",
+        "unMember": false,
+        "observer": true
+    },
+    {
+        "name": "State of Palestine",
+        "shortName": "Palestine",
+        "aliases": [
+            "PSE",
+            "Palestine"
+        ],
+        "isoCode": "PS",
+        "unMember": false,
+        "observer": true
+    }
+]

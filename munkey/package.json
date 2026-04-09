@@ -1,0 +1,24 @@
+{
+    "name": "munkey",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": [
+        "packages/shared",
+        "packages/backend",
+        "packages/frontend"
+    ],
+    "scripts": {
+        "build:shared": "npm run build -w @munkey/shared",
+        "build:backend": "npm run build -w @munkey/backend",
+        "build:frontend": "npm run build -w @munkey/frontend",
+        "build": "npm run build:shared && npm run build:backend && npm run build:frontend",
+        "dev:frontend": "npm run dev -w @munkey/frontend",
+        "dev:backend": "npm run dev -w @munkey/backend",
+        "dev:db-setup": "DYNAMODB_ENDPOINT=http://localhost:8000 npx tsx packages/backend/src/local-table-setup.ts",
+        "lint": "npm run lint --workspaces --if-present",
+        "test": "npm run test --workspaces --if-present"
+    },
+    "engines": {
+        "node": ">=20.0.0"
+    }
+}
